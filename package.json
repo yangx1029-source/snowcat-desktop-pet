@@ -4,6 +4,14 @@
   "description": "A transparent desktop pet built from Snow Shot cat GIF stickers.",
   "main": "src/main.js",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yangx1029-source/snowcat-desktop-pet.git"
+  },
+  "homepage": "https://github.com/yangx1029-source/snowcat-desktop-pet",
+  "bugs": {
+    "url": "https://github.com/yangx1029-source/snowcat-desktop-pet/issues"
+  },
   "private": true,
   "scripts": {
     "prepare-assets": "node scripts/prepare-assets.js",

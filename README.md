@@ -4,6 +4,12 @@ Snowcat is a Windows desktop pet built with Electron and native HTML/CSS/JS. It 
 
 This project is a local desktop pet. It does not take screenshots, record the screen, upload screen content, or connect to payment/store services.
 
+GitHub repository:
+
+```text
+https://github.com/yangx1029-source/snowcat-desktop-pet
+```
+
 ## Location
 
 ```text
