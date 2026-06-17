@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+npm-debug.log*
+debug-*.log
+dev-*.log
+qa-screenshot.png
+*.zip
+*.7z
+*.rar
+.DS_Store
+Thumbs.db

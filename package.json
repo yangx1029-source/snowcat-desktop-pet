@@ -1,0 +1,53 @@
+{
+  "name": "snowcat-desktop-pet",
+  "version": "0.1.0",
+  "description": "A transparent desktop pet built from Snow Shot cat GIF stickers.",
+  "main": "src/main.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "prepare-assets": "node scripts/prepare-assets.js",
+    "prepare-assets:force": "node scripts/prepare-assets.js --force",
+    "dev": "npm run prepare-assets && electron .",
+    "start": "npm run dev",
+    "pack": "npm run prepare-assets && electron-builder --dir",
+    "build": "npm run prepare-assets && electron-builder --win portable"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "devDependencies": {
+    "electron": "^38.4.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "local.snowcat.desktoppet",
+    "productName": "Snowcat",
+    "asar": false,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "assets/**/*",
+      "build/**/*",
+      "src/**/*",
+      "package.json",
+      "README.md"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    }
+  }
+}

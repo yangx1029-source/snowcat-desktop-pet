@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snowcat Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="menu-viewport">
+    <main id="menu" class="liquid-panel" aria-label="Snowcat control center">
+      <span class="panel-glow" aria-hidden="true"></span>
+      <span class="liquid-specular" aria-hidden="true"></span>
+
+      <header class="topbar">
+        <div class="identity-card">
+          <div class="name-line">
+            <span id="status-dot" class="status-dot"></span>
+            <h1 id="pet-name-title">SnowCat</h1>
+          </div>
+          <p id="subtitle">&#x4eca;&#x5929;&#x4e5f;&#x5728;&#x966a;&#x4f60;</p>
+          <span id="companion" class="meta">&#x5df2;&#x966a;&#x4f34; 0 &#x5206;&#x949f;</span>
+        </div>
+        <span id="status" class="status-pill">&#x966a;&#x4f34;&#x4e2d;</span>
+      </header>
+
+      <section class="hero-controls" aria-label="Primary controls">
+        <button class="hero-card random-card" data-action="random-expression">
+          <span class="svg-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7h3.4c2.8 0 3.9 10 6.9 10H20"/><path d="M17 14l3 3-3 3"/><path d="M4 17h3.5c1.1 0 1.9-1.1 2.7-2.6"/><path d="M14.1 9.4C15 8 15.8 7 17 7h3"/><path d="M17 4l3 3-3 3"/></svg>
+          </span>
+          <span class="hero-copy">
+            <strong>&#x968f;&#x673a;&#x8868;&#x60c5;</strong>
+            <em>127 GIF &#x5168;&#x91cf;&#x968f;&#x673a;</em>
+          </span>
+        </button>
+
+        <button class="hero-card quiet-card" data-toggle="quietMode">
+          <span class="svg-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18.5 15.8A7.4 7.4 0 0 1 8.2 5.5 7.4 7.4 0 1 0 18.5 15.8Z"/></svg>
+          </span>
+          <span class="hero-copy">
+            <strong>&#x5b89;&#x9759;&#x6a21;&#x5f0f;</strong>
+            <em id="quietModeText">&#x5173;&#x95ed;</em>
+          </span>
+        </button>
+
+        <button class="hero-card feed-card" data-action="feed-cat">
+          <span class="svg-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 13c3.8-5 10-6.2 14-3.7"/><path d="M4 14.5c4.2 3.1 10.7 2.9 16-1.2"/><path d="M5.5 11.5 4 8.5"/><path d="M18.5 9.2 21 7"/><path d="M8 16.8l.6 2.2"/><path d="M15 15.8l.6 2.4"/></svg>
+          </span>
+          <span class="hero-copy">
+            <strong>&#x5582;&#x732b;&#x6761;</strong>
+            <em id="feedCountText">&#x4eca;&#x65e5; 0 &#x6b21;</em>
+          </span>
+        </button>
+      </section>
+
+      <section id="scroll-area" class="scroll-area">
+        <div class="switch-grid" aria-label="Quick switches">
+          <button class="control-tile" data-toggle="randomEnabled">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4v16"/><path d="M18 4v16"/><path d="M8 8h8"/><path d="M8 16h8"/></svg></span>
+            <span>&#x81ea;&#x52a8;&#x968f;&#x673a;</span>
+            <strong id="randomEnabledText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="control-tile" data-toggle="screenAwareEnabled">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5A3.5 3.5 0 0 1 7.5 4h9A3.5 3.5 0 0 1 20 7.5v6A3.5 3.5 0 0 1 16.5 17h-9A3.5 3.5 0 0 1 4 13.5Z"/><path d="M9 20h6"/></svg></span>
+            <span>&#x72b6;&#x6001;&#x611f;&#x77e5;</span>
+            <strong id="screenAwareEnabledText">&#x5173;&#x95ed;</strong>
+          </button>
+          <button class="control-tile" data-toggle="alwaysOnTop">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v12"/><path d="M7 9l5-5 5 5"/><path d="M6 20h12"/></svg></span>
+            <span>&#x7f6e;&#x9876;</span>
+            <strong id="alwaysOnTopText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="control-tile" data-toggle="autoLaunch">
+            <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v8"/><path d="M7.8 7.2a7 7 0 1 0 8.4 0"/></svg></span>
+            <span>&#x5f00;&#x673a;&#x81ea;&#x542f;</span>
+            <strong id="autoLaunchText">&#x5f00;&#x542f;</strong>
+          </button>
+        </div>
+
+        <section class="glass-module follow-module">
+          <div class="module-title">&#x9f20;&#x6807;&#x8ddf;&#x968f;</div>
+          <div id="follow-options" class="segmented"></div>
+        </section>
+
+        <section class="glass-module slider-module">
+          <div class="setting-row">
+            <span>&#x900f;&#x660e;&#x5ea6;</span>
+            <strong id="opacityText">100%</strong>
+          </div>
+          <input id="opacityRange" type="range" min="60" max="100" step="5" value="100">
+        </section>
+
+        <section class="glass-module size-module">
+          <div class="setting-row">
+            <span>&#x5ba0;&#x7269;&#x5927;&#x5c0f;</span>
+            <strong id="sizeText">100%</strong>
+          </div>
+          <button class="mini-button" data-action="reset-size">&#x91cd;&#x7f6e;&#x5927;&#x5c0f;</button>
+        </section>
+
+        <button id="more-toggle" class="more-toggle" type="button" aria-expanded="false">&#x66f4;&#x591a;&#x8bbe;&#x7f6e;</button>
+        <section id="more-settings" class="more-settings">
+          <label class="name-editor">
+            <span>&#x5ba0;&#x7269;&#x540d;&#x5b57;</span>
+            <input id="petNameInput" maxlength="24" spellcheck="false">
+          </label>
+          <button class="row-toggle" data-toggle="doubleClickHide">
+            <span>&#x53cc;&#x51fb;&#x9690;&#x85cf;</span>
+            <strong id="doubleClickHideText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="row-toggle" data-toggle="edgeSnap">
+            <span>&#x8fb9;&#x7f18;&#x5438;&#x9644;</span>
+            <strong id="edgeSnapText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="row-toggle" data-toggle="roamEnabled">
+            <span>&#x81ea;&#x7531;&#x6f2b;&#x6e38;</span>
+            <strong id="roamEnabledText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="row-toggle" data-toggle="speechEnabled">
+            <span>&#x6587;&#x5b57;&#x6c14;&#x6ce1;</span>
+            <strong id="speechEnabledText">&#x5f00;&#x542f;</strong>
+          </button>
+          <button class="row-toggle muted" type="button" disabled>
+            <span>&#x4eca;&#x65e5;&#x732b;&#x6761;</span>
+            <strong id="feedCountReadonly">0 &#x6b21;</strong>
+          </button>
+        </section>
+      </section>
+
+      <footer class="dock-actions">
+        <button data-action="reset-position">&#x91cd;&#x7f6e;&#x4f4d;&#x7f6e;</button>
+        <button data-action="reset-size">&#x91cd;&#x7f6e;&#x5927;&#x5c0f;</button>
+        <button data-action="settings">&#x8bbe;&#x7f6e;</button>
+        <button class="danger" data-action="quit">&#x9000;&#x51fa;</button>
+      </footer>
+    </main>
+  </div>
+  <script src="menu.js"></script>
+</body>
+</html>

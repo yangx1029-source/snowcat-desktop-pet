@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "states": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "categories": [
+        "idle"
+      ],
+      "durationMs": [
+        8000,
+        18000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "click",
+      "label": "开心一下",
+      "categories": [
+        "click",
+        "happy"
+      ],
+      "durationMs": [
+        1600,
+        4200
+      ],
+      "random": false,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "happy",
+      "label": "开心一下",
+      "categories": [
+        "happy",
+        "click",
+        "jump"
+      ],
+      "durationMs": [
+        1800,
+        5200
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "sleep",
+      "label": "睡觉",
+      "categories": [
+        "sleep"
+      ],
+      "durationMs": [
+        12000,
+        24000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "walk",
+      "label": "散步一下",
+      "categories": [
+        "walk",
+        "relax"
+      ],
+      "durationMs": [
+        2600,
+        6800
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "work",
+      "label": "工作中",
+      "categories": [
+        "work",
+        "review"
+      ],
+      "durationMs": [
+        5000,
+        12000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "waiting",
+      "label": "等待中",
+      "categories": [
+        "waiting",
+        "attention"
+      ],
+      "durationMs": [
+        6000,
+        14000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "fail",
+      "label": "失败了",
+      "categories": [
+        "fail"
+      ],
+      "durationMs": [
+        2600,
+        6200
+      ],
+      "random": false,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "success",
+      "label": "成功了",
+      "categories": [
+        "success",
+        "happy",
+        "jump"
+      ],
+      "durationMs": [
+        1800,
+        5200
+      ],
+      "random": false,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "attention",
+      "label": "提醒我",
+      "categories": [
+        "attention",
+        "waiting"
+      ],
+      "durationMs": [
+        2200,
+        5600
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "relax",
+      "label": "放松一下",
+      "categories": [
+        "relax",
+        "walk"
+      ],
+      "durationMs": [
+        3500,
+        9000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "review",
+      "label": "观察中",
+      "categories": [
+        "review",
+        "work"
+      ],
+      "durationMs": [
+        4500,
+        10000
+      ],
+      "random": true,
+      "manual": true,
+      "main": true
+    },
+    {
+      "id": "jump",
+      "label": "跳一下",
+      "categories": [
+        "jump",
+        "happy"
+      ],
+      "durationMs": [
+        1600,
+        4200
+      ],
+      "random": false,
+      "manual": true,
+      "main": false
+    },
+    {
+      "id": "gallery",
+      "label": "全部表情",
+      "categories": [
+        "gallery"
+      ],
+      "durationMs": [
+        2000,
+        7000
+      ],
+      "random": false,
+      "manual": false,
+      "main": false
+    }
+  ]
+}

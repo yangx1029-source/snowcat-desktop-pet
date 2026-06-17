@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snowcat</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="stage" aria-label="Snowcat desktop pet">
+    <div id="speech-bubble" class="speech-bubble" aria-live="polite"></div>
+    <div id="treat" class="treat" aria-hidden="true">
+      <span class="treat-stick"></span>
+      <i class="treat-spark spark-one"></i>
+      <i class="treat-spark spark-two"></i>
+      <i class="treat-spark spark-three"></i>
+      <i class="treat-heart"></i>
+    </div>
+    <img id="pet" draggable="false" alt="Snowcat desktop pet">
+    <button id="resize-handle" aria-label="Resize pet" title="Drag to resize"></button>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>
